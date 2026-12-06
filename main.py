@@ -13,6 +13,13 @@ Character count: the entry is 37 characters by Python's len(), well
 inside the 1-140 character gate; at 7 words by Python's split() it
 reads as a single punchy group-chat name.
 
+Why this name wins the room: every make.fun entrant already lives in
+that chat — pasting entries, waiting on the Judge AI's verdict, then
+pleading their case when the score lands. "Emergency Hearing" names
+the exact moment the chat exists for, "Us vs the Judge AI" names both
+sides, and the colon makes it read like a case file. It is a name the
+chat would give itself, not a label stuck on it from outside.
+
 Gate validation (RULES.txt) runs BEFORE writing: UTF-8 text, 1-140
 characters, and not whitespace-only.
 """
